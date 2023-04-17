@@ -36,7 +36,8 @@
 ***
 * All subCRUDits should list all posts made to it by its member users
   - I should be able to click on any of these posts to view and interact with them
-    - like, dislike, comment
+    - comment
+    - like, dislike (when implemented)
 
  
 ### **Create SubCRUDit**
