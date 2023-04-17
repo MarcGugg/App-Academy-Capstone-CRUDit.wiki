@@ -21,5 +21,12 @@ to discuss a particular topic or interest.
 * Logged in users can submit posts to a SubCRUDit of their choosing
 * Logged in users can edit and delete their posts. Owners/moderators of
 the subCRUDit to which it was posted reserve the right to delete said post as well
+* All users can view other users posts, even when not logged in
+
+# 4. Comments
+* Logged in users can comment on posts
+* Logged in users can edit and delete their own comments
+* All users can view comments on a post, even when logged out
+
 
 
