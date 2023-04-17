@@ -33,7 +33,12 @@
 ***
 **All SubCRUDits**
 
+***
+* All subCRUDits should list all posts made to it by its member users
+  - I should be able to click on any of these posts to view and interact with them
+    - like, dislike, comment
 
  
 ### **Create SubCRUDit**
-* When logged in, I should be able to create my own new SubCRUDit
+* When logged in, I should be able to create my own new SubCRUDit, of which I will be the owner
+
