@@ -56,4 +56,4 @@ on `/subcrudits/:subId`
 ### **Deleting SubCRUDit**
 on `/subcrudits/:subId`
 * I should be able to delete a subCRUDit if I am the owner
-   -this will delete all posts on it
+   - this will delete all posts on it
