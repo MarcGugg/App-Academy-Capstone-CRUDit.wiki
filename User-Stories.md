@@ -87,5 +87,5 @@ on the `/posts/:postId` page
 
 ### **Deleting Posts**
 on the `/posts/:postId` page
-* If I am logged in and either the author of a post, or the owner of the SubCRUDit to
+* If I am logged in and either the author of a post, a moderator in/the owner of the SubCRUDit to
  which it was posted, I should be able to click a Delete Post button to delete the post
