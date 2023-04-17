@@ -57,3 +57,11 @@ on `/subcrudits/:subId`
 on `/subcrudits/:subId`
 * I should be able to delete a subCRUDit if I am the owner
    - this will delete all posts on it
+
+
+
+# Posts
+
+### **Creating Posts**
+on `/subcrudits/:subId`
+* When logged in, I should be able to create a post
