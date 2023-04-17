@@ -1,3 +1,25 @@
 # MVP Feature List
 CRUDit is a website for people to join communities in which they can post all about 
 and discuss common interests with like-minded people, interacting with their posts by liking, disliking, and commenting 
+
+# 1. New account creation, log-in/out, and demo user log-in/out
+* Users can sign up, log in, and log out.
+* Users can use a demo account to try the site
+without making their own account.
+* Whether or not they are logged in, users will be directed to 
+the home page, where they will see various posts from many different communities,
+or SubCRUDits.
+* Should they so choose, a user can create a new SubCRUDit for people
+to discuss a particular topic or interest.
+* users cannot use a number of features if not logged in
+(liking/disliking, posting, commenting, SubCRUDit creation).
+
+# 2. Hosting on Render
+* Lol. LMAO, even
+
+# 3. Posts
+* Logged in users can submit posts to a SubCRUDit of their choosing
+* Logged in users can edit and delete their posts. Owners/moderators of
+the subCRUDit to which it was posted reserve the right to delete said post as well
+
+
