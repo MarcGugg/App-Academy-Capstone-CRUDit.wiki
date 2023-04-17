@@ -28,5 +28,6 @@ the subCRUDit to which it was posted reserve the right to delete said post as we
 * Logged in users can edit and delete their own comments
 * All users can view comments on a post, even when logged out
 
-
+# Future Features
+## 
 
