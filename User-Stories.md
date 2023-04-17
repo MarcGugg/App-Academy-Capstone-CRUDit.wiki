@@ -35,3 +35,4 @@
 
  
 ### **Create SubCRUDit**
+* When logged in, I should be able to create my own new SubCRUDit
