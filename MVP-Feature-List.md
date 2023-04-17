@@ -12,7 +12,7 @@ or SubCRUDits.
 * Should they so choose, a user can create a new SubCRUDit for people
 to discuss a particular topic or interest.
 * users cannot use a number of features if not logged in
-(liking/disliking, posting, commenting, SubCRUDit creation).
+(liking/disliking, posting, commenting, SubCRUDit creation, following).
 
 # 2. Hosting on Render
 * Lol. LMAO, even
