@@ -79,3 +79,13 @@ on `/subcrudits/:subId`
 
 on the `/posts/:postId` page
 * I should see the content of the post and the comments if there are any
+
+### **Updating Posts**
+on the `/posts/:postId` page
+* If I am logged in and the author of a post, I should be able to click an edit button
+  and edit the content of a post
+
+### **Deleting Posts**
+on the `/posts/:postId` page
+*If I am logged in and either the author of a post, or the owner of the SubCRUDit to
+ which it was posted, I should be able to click a Delete Post button to delete the post
