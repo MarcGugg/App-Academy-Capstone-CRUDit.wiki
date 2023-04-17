@@ -64,4 +64,18 @@ on `/subcrudits/:subId`
 
 ### **Creating Posts**
 on `/subcrudits/:subId`
-* When logged in, I should be able to create a post
+* When logged in, I should be able to create a post to that subCRUDit
+  - I should be able to click a button, which will take me to a form
+    at `/subcrudits/:subId/post`,
+    where I will fill out a post header and text body, then click
+    a submit button to post to the subCRUDit
+
+### **Viewing Posts**
+on the `/` (home) page
+* Whether logged in or out, I should see posts from various subCRUDits
+
+on `/subcrudits/:subId`
+* Whether logged in or out, I should see posts from this subCRUDit
+
+on the `/posts/:postId` page
+* I should see the content of the post and the comments if there are any
