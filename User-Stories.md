@@ -40,5 +40,20 @@
 
  
 ### **Create SubCRUDit**
-* When logged in, I should be able to create my own new SubCRUDit, of which I will be the owner
+When on the `/` (home) page:
+    * When logged in, I should be able to create my own new SubCRUDit, of which I will be the owner
 
+### **Viewing SubCRUDits**
+on `/subcrudits/:subId`
+* Whether or not I am logged in, I should be able to view any SubCRUDit by searching for it /
+clicking its name
+
+### **Updating SubCRUDit**
+on `/subcrudits/:subId`
+* I should be able to change the information of a SubCRUDit that I own
+   - change name, add/remove moderators, delete posts/comments
+
+### **Deleting SubCRUDit**
+on `/subcrudits/:subId`
+* I should be able to delete a subCRUDit if I am the owner
+   -this will delete all posts on it
