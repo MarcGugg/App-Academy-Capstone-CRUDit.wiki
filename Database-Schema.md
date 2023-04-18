@@ -1,3 +1,3 @@
 # Database Schema
 
-![CRUDit-db-schema](https://user-images.githubusercontent.com/109707298/232640778-83f6563d-e5ef-4b87-8b13-6a41fcf6c475.png)
+![CRUDit-schema](https://user-images.githubusercontent.com/109707298/232653701-5c32d43e-c14a-4d07-b436-6cb4bcba4049.png)
