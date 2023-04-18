@@ -15,7 +15,7 @@ to discuss a particular topic or interest.
 (liking/disliking, posting, commenting, SubCRUDit creation, following).
 
 # 2. Hosting on Render
-
+* Site will be hosted on render
 # 3. Posts
 * Logged in users can submit posts to a SubCRUDit of their choosing
 * Logged in users can edit and delete their posts. Owners/moderators of
