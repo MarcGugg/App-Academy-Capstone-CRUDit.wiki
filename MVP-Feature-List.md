@@ -25,6 +25,8 @@ the subCRUDit to which it was posted reserve the right to delete said post as we
 
 # 4. SubCRUDits
 * Logged in users can create, edit, and delete their own SubCRUDits
+  - editing consists of changing the name, description, and moderators of a
+    given SubCRUDit
 * All users, whether logged in or not, can visit all SubCRUDits
 
 # Future Features
