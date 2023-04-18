@@ -15,7 +15,6 @@ to discuss a particular topic or interest.
 (liking/disliking, posting, commenting, SubCRUDit creation, following).
 
 # 2. Hosting on Render
-* Lol. LMAO, even
 
 # 3. Posts
 * Logged in users can submit posts to a SubCRUDit of their choosing
