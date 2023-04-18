@@ -14,6 +14,8 @@
 # View SubCRUDit
 ![CRUDit-SubCRUDit-page](https://user-images.githubusercontent.com/109707298/232639045-3a568e31-e850-4638-a529-d7dcc6f5074a.PNG)
 
+# Update SubCRUDit
+
 # Delete SubCRUDit
 There will be a button on the SubCRUDit page giving the owner the option to delete
 
