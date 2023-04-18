@@ -29,9 +29,7 @@ There will be a button on the SubCRUDit page giving the owner the option to dele
   - Click the 'Delete' button as seen below to delete the post
   - Click 'Edit Post' to go to an edit post form
     - Edit post form will be identical to Create post form except the 'Post' button will say 'Edit' instead
-
-![CRUDit-edit-and-delete-post](https://user-images.githubusercontent.com/109707298/232640483-cbd49e7f-9b94-4635-9a9c-82622c710fd7.png)
-
+![CRUDit-edit-and-delete-post](https://user-images.githubusercontent.com/109707298/232640542-c212c99b-0f13-45b1-bee6-72e376172f68.jpg)
 
 
 
