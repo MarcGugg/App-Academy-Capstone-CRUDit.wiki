@@ -9,7 +9,8 @@
 ![CRUDit-homepage](https://user-images.githubusercontent.com/109707298/232638948-770444b7-ac25-4b79-b53f-44ef9f855559.PNG)
 
 # Create SubCRUDit
-![CRUDit-create-subCRUDit](https://user-images.githubusercontent.com/109707298/232638977-765a3482-aa33-4372-900b-6fce8fb82562.png)
+
+![Create-SubCRUDit-NEW](https://user-images.githubusercontent.com/109707298/232656335-0c8e7654-956e-4af0-b02b-589f98194c8d.png)
 
 # View SubCRUDit
 ![CRUDit-SubCRUDit-page](https://user-images.githubusercontent.com/109707298/232639045-3a568e31-e850-4638-a529-d7dcc6f5074a.PNG)
