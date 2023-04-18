@@ -23,20 +23,25 @@ to discuss a particular topic or interest.
 the subCRUDit to which it was posted reserve the right to delete said post as well
 * All users can view other users posts, even when not logged in
 
-# 4. Comments
+# 5. SubCRUDits
+* Logged in users can create, edit, and delete their own SubCRUDits
+* All users, whether logged in or not, can visit all SubCRUDits
+
+# Future Features
+
+# 5. Comments
 * Logged in users can comment on posts
 * Logged in users can edit and delete their own comments
 * All users can view comments on a post, even when logged out
 
-# Future Features
-# 5. Following
+# 6. Following
 * Logged in users can follow and unfollow subCRUDits
 * Logged in users can follow and unfollow other users
 * Logged in users can view the users and subCRUDits they follow
    - When following is implemented, a logged in user's homepage will be populated
     by posts from users and SubCRUDits that they follow, rather than a random assortment
 
-# 6. Liking
+# 7. Liking
 * Logged in users can like/dislike posts and comments
 on `users/:userId/likes` and `users/:userId/dislikes`
 * Users can view posts they've previously liked and disliked, respectively
