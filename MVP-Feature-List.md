@@ -23,7 +23,7 @@ to discuss a particular topic or interest.
 the subCRUDit to which it was posted reserve the right to delete said post as well
 * All users can view other users posts, even when not logged in
 
-# 5. SubCRUDits
+# 4. SubCRUDits
 * Logged in users can create, edit, and delete their own SubCRUDits
 * All users, whether logged in or not, can visit all SubCRUDits
 
