@@ -42,8 +42,7 @@
  
 ### **Create SubCRUDit**
 When on the `/` (home) page
-
-    * When logged in, I should be able to create my own new SubCRUDit, of which I will be the owner
+* When logged in, I should be able to create my own new SubCRUDit, of which I will be the owner
 
 ### **Viewing SubCRUDits**
 on `/subcrudits/:subId`
