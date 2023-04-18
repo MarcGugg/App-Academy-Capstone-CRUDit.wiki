@@ -12,7 +12,7 @@
 
 ### **Log in**
  * If I have an account, I should be able to log in via log-in form
-  -when on /login page:
+  - when on /login page:
     * I would like to be able to enter my email and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the log-in form.
   
