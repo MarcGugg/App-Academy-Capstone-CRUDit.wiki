@@ -47,6 +47,6 @@ the subCRUDit to which it was posted reserve the right to delete said post as we
 on `users/:userId/likes` and `users/:userId/dislikes`
 * Users can view posts they've previously liked and disliked, respectively
 
-#8. Moderation
+# #8. Moderation
 * Subs can have moderators who can delete posts from a sub
 
