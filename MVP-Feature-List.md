@@ -25,7 +25,7 @@ the subCRUDit to which it was posted reserve the right to delete said post as we
 # 4. SubCRUDits
 * Logged in users can create, edit, and delete their own SubCRUDits
   - editing consists of changing the name, description, and moderators of a
-    given SubCRUDit
+    given SubCRUDit (moderators when implemented)
 * All users, whether logged in or not, can visit all SubCRUDits
 
 # Future Features
@@ -46,4 +46,7 @@ the subCRUDit to which it was posted reserve the right to delete said post as we
 * Logged in users can like/dislike posts and comments
 on `users/:userId/likes` and `users/:userId/dislikes`
 * Users can view posts they've previously liked and disliked, respectively
+
+#8 Moderation
+*Subs can have moderators who can delete posts from a sub
 
