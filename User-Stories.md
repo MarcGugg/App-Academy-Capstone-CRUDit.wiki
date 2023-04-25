@@ -52,7 +52,7 @@ clicking its name
 ### **Updating SubCRUDit**
 on `/subcrudits/:subId`
 * I should be able to change the information of a SubCRUDit that I own
-   - change name/description, add/remove moderators, delete posts/comments
+   - change name/description, add/remove moderators(when implemented), delete posts/comments(comments when implemented)
 
 ### **Deleting SubCRUDit**
 on `/subcrudits/:subId`
