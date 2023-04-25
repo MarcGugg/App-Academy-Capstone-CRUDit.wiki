@@ -48,5 +48,5 @@ on `users/:userId/likes` and `users/:userId/dislikes`
 * Users can view posts they've previously liked and disliked, respectively
 
 #8 Moderation
-*Subs can have moderators who can delete posts from a sub
+* Subs can have moderators who can delete posts from a sub
 
